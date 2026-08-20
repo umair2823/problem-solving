@@ -1,11 +1,3 @@
-# Python Problem Solving Practice
-# 30 Problems - Easy to Advanced
-# Solutions avoid common built-in functions where practical.
-# Try each problem yourself before reading the solution.
-
-# ============================================================
-# LEVEL 1 - VERY EASY
-# ============================================================
 
 # 1. Even or Odd
 num = int(input("1. Enter number: "))
@@ -94,16 +86,8 @@ while i <= 10:
 # 9. Count Digits
 num = int(input("\n9. Enter number: "))
 count = 0
-
-if num == 0:
-    count = 1
-else:
-    if num < 0:
-        num = -num
-
-    while num > 0:
-        num = num // 10
-        count = count + 1
+for i in str(num):
+    count = count + 1
 
 print("Digits:", count)
 
@@ -120,21 +104,14 @@ while num > 0:
 print("Reverse:", reverse)
 
 
-# ============================================================
-# LEVEL 2 - BASIC PROBLEM SOLVING
-# ============================================================
-
 # 11. Palindrome Number
 num = int(input("\n11. Enter number: "))
-original = num
-reverse = 0
 
-while num > 0:
-    digit = num % 10
-    reverse = reverse * 10 + digit
-    num = num // 10
+reverse = str(num)[::-1]
 
-if original == reverse:
+
+
+if str(num) == reverse:
     print("Palindrome")
 else:
     print("Not Palindrome")
@@ -227,24 +204,15 @@ print("Vowels:", count)
 
 # 17. Reverse a String
 text = input("\n17. Enter text: ")
-reverse = ""
-i = 0
-
-while i < len(text):
-    reverse = text[i] + reverse
-    i = i + 1
+reverse = text[::-1]
 
 print("Reverse:", reverse)
 
 
 # 18. Palindrome String
 text = input("\n18. Enter text: ")
-reverse = ""
-i = 0
+reverse = text[::-1]
 
-while i < len(text):
-    reverse = text[i] + reverse
-    i = i + 1
 
 if text == reverse:
     print("Palindrome")
@@ -285,9 +253,7 @@ else:
         print("Not Prime")
 
 
-# ============================================================
-# LEVEL 3 - MEDIUM
-# ============================================================
+
 
 # 21. Fibonacci Series
 n = int(input("\n21. How many Fibonacci terms? "))
@@ -387,9 +353,6 @@ while i < 5:
     i = i + 1
 
 
-# ============================================================
-# LEVEL 4 - ADVANCED PROBLEM SOLVING
-# ============================================================
 
 # 26. Two Sum
 numbers = [2, 7, 11, 15]
@@ -523,21 +486,3 @@ while True:
 
     else:
         print("Invalid choice")
-
-
-# ============================================================
-# PRACTICE RULE
-# ============================================================
-# Try to solve each problem yourself before looking at the
-# solution. First understand the logic, then write the code.
-#
-# Recommended order:
-# 1-10   -> if/else, loops, arithmetic
-# 11-20  -> numbers, strings, lists, nested logic
-# 21-25  -> medium list problems
-# 26-30  -> DSA-style problem solving
-#
-# After mastering these, move to:
-# Functions -> Recursion -> Searching -> Sorting ->
-# Two Pointers -> Sliding Window -> Hashing -> Stack/Queue ->
-# Linked List -> Trees -> Graphs -> Dynamic Programming
